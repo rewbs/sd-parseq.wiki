@@ -1,5 +1,17 @@
 ## What's new?
 
+### Version 0.1.57
+* Biquad filter available on reference audio.
+* Loads of new maths functions and constants (`_cos`, `_sin`, `_tan`, `PI`, `E` etc...). Note that unlike `sin`, `sq`, `saw`, `pulse` and `tri`, these new ones starting with `_` are plain maths functions, *not oscillators*.
+* Allow creating new doc from existing doc ("clone current document" in the new dialog)
+* Fixes to revert operations (prompts correctly restored on revert).
+* Rework file browser UI: easier to list all documents and drill down into versions for a given document, add button to delete document, enable cloning specific version to new doc.
+* Database management tools (import/export/clean/delete the full parseq database).
+* Frame number now visible in grid even when locked to beats/seconds.
+* Improve performance of load dialog (file list populated within ~1s with 300+ documents)
+* Improved decimation algorithm for timeseries.
+* Add an obvious shortcut to edit the final frame for those who thought Parseq was limited to 119 frames. 🙂
+
 ### Version 0.1.53
 
 * All functionality from the Audio Analyser has been moved into other parts of the UI. The audio analyser is now deprecated and will be removed in upcoming versions.
