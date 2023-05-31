@@ -1,5 +1,13 @@
 ## What's new?
 
+### Version 0.1.61
+* Experimental camera movement preview section. Enjoy!
+
+https://github.com/rewbs/sd-parseq/assets/74455/03a18a78-e804-4e90-a061-1d9c1d063564
+
+* Improved load dialog with autocomplete.
+* /raw route, to output only rendered JSON ([example](https://sd-parseq.web.app/raw?parseq=%7B%22meta%22%3A%7B%22generated_by%22%3A%22sd_parseq%22%2C%22version%22%3A%220.1.57%22%2C%22generated_at%22%3A%22Wed%2C+24+May+2023+14%3A04%3A59+GMT%22%7D%2C%22prompts%22%3A%5B%7B%22name%22%3A%22Prompt+1%22%2C%22positive%22%3A%22A+cluster+of+beautiful+%28strange%29+%28fungus%2C+lychen%2C+mushroom%3A1.1%29+in+a+lush+forest%2C+cinematic+lighting%2C+%28photorealistic%29%2C+depth+of+field%2C+macro+photography.%22%2C%22negative%22%3A%22cropped%2C+watermark%2C+logo%2C+text%2C+signature%2C+copyright%2C+writing%2C+letters%2C%5Cnlow+quality%2C+artefacts%2C+bad+art%2C+poorly+drawn%2C+lowres%2C+simple%2C+pixelated%2C+grain%2C+noise%2C+blurry%2C%5Cncartoon%2C+computer+game%2C+video+game%2C+painting%2C+drawing%2C+sketch%2C%5Cndisfigured%2C+deformed%2C+ugly%22%2C%22allFrames%22%3Atrue%2C%22from%22%3A0%2C%22to%22%3A119%2C%22overlap%22%3A%7B%22inFrames%22%3A0%2C%22outFrames%22%3A0%2C%22type%22%3A%22none%22%2C%22custom%22%3A%22prompt_weight_1%22%7D%7D%5D%2C%22options%22%3A%7B%22input_fps%22%3A20%2C%22bpm%22%3A120%2C%22output_fps%22%3A20%2C%22cc_window_width%22%3A0%2C%22cc_window_slide_rate%22%3A1%2C%22cc_use_input%22%3Afalse%7D%2C%22managedFields%22%3A%5B%22strength%22%2C%22seed%22%2C%22translation_x%22%5D%2C%22displayedFields%22%3A%5B%22translation_x%22%5D%2C%22keyframes%22%3A%5B%7B%22frame%22%3A0%2C%22zoom%22%3A1%2C%22zoom_i%22%3A%22C%22%2C%22seed%22%3A3272688462%2C%22strength_i%22%3A%22S-pulse%28p%3D4b%2C+pw%3D1f%2C+a%3D0.15%29%22%2C%22seed_i%22%3A%22S%2Bf%22%2C%22translation_x%22%3A16%2C%22translation_x_i%22%3A%22prev_computed_value+%2B+%5Cn++S*abs%28sin%28p%3D2b%2C+ps%3D0.25b%29%5E5%29%22%7D%2C%7B%22frame%22%3A160%7D%5D%2C%22timeSeries%22%3A%5B%5D%2C%22keyframeLock%22%3A%22beats%22%7D&docId=dummy-doc-id)). Useful for testing and batch Deforum settings generation. Note that rendering is still all done client-side so this won't work as a curlable API, because you need to hit it with a javascript enabled browser. Works well with headless browsers e.g. playwright. 
+
 ### Version 0.1.57
 * Biquad filter available on reference audio.
 * Loads of new maths functions and constants (`_cos`, `_sin`, `_tan`, `PI`, `E` etc...). Note that unlike `sin`, `sq`, `saw`, `pulse` and `tri`, these new ones starting with `_` are plain maths functions, *not oscillators*.
