@@ -1,6 +1,11 @@
 ## What's new?
 
 ### Version 0.1.69
+
+| Common prompt  & reorder prompts | Mini footer | `posneg()` functions | Named bezier curves | Noise functions | Bezier offset override |
+|--- |--- |--- |--- |--- |--- |
+| <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de"> |  <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39"> | <img width="300" src="https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b"> |
+
 * Prompt changes no longer trigger so many saves & re-renders while you're typing, so you should see fewer slow-downs when typing your prompts  (except with >10 prompts which can still be slow - still working on that…)
 * If you have 2 or more prompts, you can now add a **common prompt** which is appended to the end of every prompt. No more copying & pasting common text across all your prompts!
 * Added button to **re-order prompts** based on their start position.
@@ -13,6 +18,17 @@
    * `perlin()` which is essentially the same thing but using a perlin noise generator, another kind of smooth rand.
    * `vibe()` which plots points at random intervals and draws bezier curves between them. You can use args `min` and `max` to define the value range for those points, `pmin` and `pmax` to define the distance range between the points (or just `p` to override them to a single value), and the same `c` or `x1,y1,x2,y2` args as `bez()` for defining the shape of the bezier curves.
 * New `os` optional offset argument on bez() to override the render position of the current curve. 0 represents the start of the curve and 1 the end.
+
+
+
+
+
+
+
+
+
+
+
 
 ### Version 0.1.61
 * Experimental camera movement preview section. Enjoy!
