@@ -4,7 +4,11 @@
 
 | Common prompt  & reorder prompts | Mini footer | `posneg()` functions | Named bezier curves | Noise functions | Bezier offset override |
 |--- |--- |--- |--- |--- |--- |
-| <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de"> |  <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39"> | <img width="300" src="https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1"> | <img width="300" alt="image" src="https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b"> |
+| [<img src="https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de">](https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c">](https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39">](https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8">](https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1">](https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b">](https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b) |
+
+
+
+
 
 * Prompt changes no longer trigger so many saves & re-renders while you're typing, so you should see fewer slow-downs when typing your prompts  (except with >10 prompts which can still be slow - still working on that…)
 * If you have 2 or more prompts, you can now add a **common prompt** which is appended to the end of every prompt. No more copying & pasting common text across all your prompts!
