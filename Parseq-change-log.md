@@ -1,5 +1,19 @@
 ## What's new?
 
+### Version 0.1.69
+* Prompt changes no longer trigger so many saves & re-renders while you're typing, so you should see fewer slow-downs when typing your prompts  (except with >10 prompts which can still be slow - still working on that…)
+* If you have 2 or more prompts, you can now add a common prompt which is appended to the end of every prompt. No more copying & pasting common text across all your prompts!
+* Added button to re-order prompts based on their start position.
+* When importing a TimeSeries from audio, you can now see the spectrogram below the normal waveform.
+* The footer can be unpinned so that it reduces to a single-line footer that expands on hover.
+* New functions posneg(“prompt”, weight) and posneg_lora(“loraName”, weight) which automatically copy prompt fragments between the positive and negative prompt  depending on whether weight is a positive or negative number, to save you having to mess around with if/else statements. Example here:  https://sd-parseq--staging-wc7fqt39.web.app/?importRemote=GUWZvNjsIQOWlB5HVb2uT3vEg4u1%2Fdoc-a40b4b09-840e-40b1-88f2-84e75d7320be-1686050469954.json&token=1a16fec8-e5af-418d-9215-d7c4f961c05d
+* Tired of messing around with `x1,y1,x2,y2` when tweaking your bezier curves? You can now reference a curve name like `bez(c="easeOut")`.  Supports all values on https://easings.net/ except elastic an bounce, plus some convenience aliases. See [the code for the full list](https://github.com/rewbs/sd-parseq/blob/master/src/parseq-lang/parseq-lang-ast.ts#LL948C18-L948C18). You can still work with the values from https://cubic-bezier.com/ if you don't like any of the pre-defined curves. 
+* New smooth noise functions: 
+   * `smrand()`, which is a simplex noise generator (smooth noise). Can take args min, max and sm which is a smoothing factor from 1 to 100.
+   * `perlin()` which is essentially the same thing but using a perlin noise generator, another kind of smooth rand.
+   * `vibe()` which plots points at random intervals and draws bezier curves between them. You can use args `min` and `max` to define the value range for those points, `pmin` and `pmax` to define the distance range between the points (or just `p` to override them to a single value), and the same `c` or `x1,y1,x2,y2` args as `bez()` for defining the shape of the bezier curves.
+* New `os` optional offset argument on bez() to override the render position of the current curve. 0 represents the start of the curve and 1 the end.
+
 ### Version 0.1.61
 * Experimental camera movement preview section. Enjoy!
 
