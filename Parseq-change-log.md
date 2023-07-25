@@ -1,14 +1,34 @@
 ## What's new?
 
+### Version 0.1.92
+
+* Dark mode. Toggle it from the button in the header. I have almost certainly missed some colours that need to be updated, so let me know if you spot anything that needs to be adjusted. Help very welcome – for the bits that aren't handled by MUI, [the colour schemes are defined in this file](https://github.com/rewbs/sd-parseq/blob/master/src/theme.ts).
+* Import prompts. Supported formats are Deforum-style JSON (`{"frame number":"prompt"...}`) or flat files. Negative prompts split out using `--neg` as the separator within the prompt. Imported prompts are added to existing prompts (no prompts are removed).
+* Hotkeys. Currently supported are:
+  * `ctlr/cmd-z` to undo, `shift-ctlr/cmd-z` to redo
+  * `space` to play/pause audio reference
+  * `shift-space` to play audio reference from start
+  * `ctrl-space` to play audio reference from last pause position
+  * `ctrl-a` to add marker at current playback position.
+* Add functions `info_match_since()` and `info_match_until()`.
+* A brief description of what changed is visible for each version in the browser view for a given document.
+
+### Version 0.1.82
+
+* Live function documentation with examples: https://sd-parseq.web.app/functionDocs
+* New functions `computed_at()` , `info_match_gap()`, `info_match_progress()`, `recompute_if()`. See above docs for details.
+* Prompt frame positions are automatically updated if frame lock is seconds/beats and fps/bpm is changed. So no need to reposition all your prompts if you change from 20 to 30 fps.
+* New context variable `last_frame`, which returns the last frame number.
+* New delta parameter on the `bez()` function, so you can specify the end value as a delta of the start value.
+* Allow maths expressions when editing value cells. Note that expressions are not persisted: the value is calculated immediately and the result is persisted.
+* An option to generate Parseq data that will result in the animation being rendered in reverse.
+* Choose whether common prompts should be appended or prepended option.
+
 ### Version 0.1.69
 
 | Common prompt  & reorder prompts | Mini footer | `posneg()` functions | Named bezier curves | Noise functions | Bezier offset override |
 |--- |--- |--- |--- |--- |--- |
 | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de">](https://github.com/rewbs/sd-parseq/assets/74455/2f7c5fc0-1a0e-4a70-b9ae-7fd683bcb0de) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c">](https://github.com/rewbs/sd-parseq/assets/74455/815153c4-146b-4c94-bd49-943d4e86106c) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39">](https://github.com/rewbs/sd-parseq/assets/74455/8a868b63-6a2e-4fed-ae3f-eafdb43f9d39) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8">](https://github.com/rewbs/sd-parseq/assets/74455/96ba656b-b8e4-471d-beef-395513c5ade8) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1">](https://github.com/rewbs/sd-parseq/assets/74455/3897c0bb-c934-42f8-970f-f51ee22fb2d1) | [<img src="https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b">](https://github.com/rewbs/sd-parseq/assets/74455/eaeee0ec-5c94-47cb-8bd5-12cd9814ae2b) |
-
-
-
-
 
 * Prompt changes no longer trigger so many saves & re-renders while you're typing, so you should see fewer slow-downs when typing your prompts  (except with >10 prompts which can still be slow - still working on that…)
 * If you have 2 or more prompts, you can now add a **common prompt** which is appended to the end of every prompt. No more copying & pasting common text across all your prompts!
