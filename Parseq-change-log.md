@@ -9,7 +9,7 @@
   * `space` to play/pause audio reference
   * `shift-space` to play audio reference from start
   * `ctrl-space` to play audio reference from last pause position
-  * `ctrl-a` to add marker at current playback position.
+  * `shift-a` to add marker at current playback position.
 * Add functions `info_match_since()` and `info_match_until()`.
 * A brief description of what changed is visible for each version in the browser view for a given document.
 
