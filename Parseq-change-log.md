@@ -1,11 +1,28 @@
 ## What's new?
 
+### Version 0.1.111
+* New "raw schedule" export section which allows you to copy & paste schedules generated in Parseq with ComfyUI (via [FizzleDorf's custom nodes](https://github.com/FizzleDorf/ComfyUI_FizzNodes)) or directly in plain Deforum.
+* The following fields can now be controlled with Parseq: `clipskip`, `noise_multiplier`, `cadence_flow_factor`, `redo_flow_factor`
+* You can now optionally show prompts and interpolated values at keyframes in the grid (see screenshot)
+* You can shift all audio events by a fixed number of ms. This is useful when an algorithm detects events with a consistent offset.
+* Fix: The audio event counter is correctly reset when you clear events.
+* Fix: the defaults for the cn_N_end_guidance fields is now 1 instead of 100.
+
+### Version 0.1.102
+* cheat sheet for hotkeys
+* some buttons to make scrolling and zooming less of a mystery. 🙂
+
+### Version 0.1.99
+* Fractional FPS and BPM are now supported
+* All the Biquad filter options are now exposed
+* Minor darkmode fixes to text in keyframe dialogs
+
 ### Version 0.1.92
 
 * Dark mode. Toggle it from the button in the header. I have almost certainly missed some colours that need to be updated, so let me know if you spot anything that needs to be adjusted. Help very welcome – for the bits that aren't handled by MUI, [the colour schemes are defined in this file](https://github.com/rewbs/sd-parseq/blob/master/src/theme.ts).
 * Import prompts. Supported formats are Deforum-style JSON (`{"frame number":"prompt"...}`) or flat files. Negative prompts split out using `--neg` as the separator within the prompt. Imported prompts are added to existing prompts (no prompts are removed).
 * Hotkeys. Currently supported are:
-  * `ctlr/cmd-z` to undo, `shift-ctlr/cmd-z` to redo
+  * `ctrl/cmd-z` to undo, `shift-ctlr/cmd-z` to redo
   * `space` to play/pause audio reference
   * `shift-space` to play audio reference from start
   * `ctrl-space` to play audio reference from last pause position
